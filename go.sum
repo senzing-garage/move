@@ -61,8 +61,8 @@ github.com/sagikazarmark/locafero v0.12.0 h1:/NQhBAkUb4+fH1jivKHWusDYFjMOOKU88ee
 github.com/sagikazarmark/locafero v0.12.0/go.mod h1:sZh36u/YSZ918v0Io+U9ogLYQJ9tLLBmM4eneO6WwsI=
 github.com/senzing-garage/go-cmdhelping v0.4.0 h1:k4UloXvsa/i+yY9wOMNfU9KexiiZA3Q+U6rhi5Akoh8=
 github.com/senzing-garage/go-cmdhelping v0.4.0/go.mod h1:NX5gXnnguGFXCv8AzIV8XEP8p1q0leW3LFaaNrpleVc=
-github.com/senzing-garage/go-helpers v0.7.0 h1:VIwNJbCjonCY0yYpIcDb/ECS4mSiLXvj2rKZxUoKOFw=
-github.com/senzing-garage/go-helpers v0.7.0/go.mod h1:vl/qvpKvLSxKeC+JDOuEHMjQeub6fusZR2E5iAEnzIc=
+github.com/senzing-garage/go-helpers v0.8.0 h1:JbPMvSpsGMOhrm8//cUU1P8/G3DNsrvJZ/pDzadQGzQ=
+github.com/senzing-garage/go-helpers v0.8.0/go.mod h1:WgH0abyp/w9CtZyQ04Ft30ptXClEI1wHPYlqUN3y1VE=
 github.com/senzing-garage/go-logging v1.6.0 h1:tE9XmSCRdaHFhXZc5XHtCc13q15AeDaDuhdS1yeitBU=
 github.com/senzing-garage/go-logging v1.6.0/go.mod h1:E6TilOgbFCrIm3iuGlf14+ZNtu/cQoNKJ/iAdI6O/Qo=
 github.com/senzing-garage/go-messaging v1.6.0 h1:0aT15296s2vOAwMmzQ5NhAcX2j+0xff0Y+pG3obSTBs=
@@ -91,10 +91,10 @@ github.com/subosito/gotenv v1.6.0/go.mod h1:Dk4QP5c2W3ibzajGcXpNraDfq2IrhjMIvMSW
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.yaml.in/yaml/v3 v3.0.4/go.mod h1:DhzuOOF2ATzADvBadXxruRBLzYTpT36CKvDb3+aBEFg=
-go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
-go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
-golang.org/x/exp v0.0.0-20261011100332-faecfb24eb49 h1:pQo5TwmxKJvI8k39uYS2Gqkk8OXWxX/TMSis2Twp1AQ=
-golang.org/x/exp v0.0.0-20261011100332-faecfb24eb49/go.mod h1:DBoxwWhjaW8DJJw/YeM4zpeOKMC1FMXSblsYy+1mFSw=
+go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
+go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
+golang.org/x/exp v0.0.0-20261109185158-a52e3aef5920 h1:qr+tk4P56rtbVVAJDyAr5LAOiaD/XhZCoRTr4SfLxAk=
+golang.org/x/exp v0.0.0-20261109185158-a52e3aef5920/go.mod h1:J3U+E8RzytcGvwz+uJuAP4zULJ2TkAQBnmPZMexpdXs=
 golang.org/x/sys v0.49.0 h1:XbzkgYJHdqh/8m2Uu0W/dQv8nktxx4BFHp1M0gROTXA=
 golang.org/x/sys v0.49.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
 golang.org/x/text v0.43.0 h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=
